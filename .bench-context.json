@@ -1,0 +1,10 @@
+{
+  "max_submissions": 7,
+  "problem_name": "File Storage BPT",
+  "problem_id": "016",
+  "timestamp": "20260426155925",
+  "acmoj_problem_id": "2697",
+  "model": "claude-opus-4-7",
+  "effort": "high",
+  "branch": "bench/016-custom-20260426155925"
+}
